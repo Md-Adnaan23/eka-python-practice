@@ -1,6 +1,3 @@
-# eka-python-practice
-Python concepts and hands-on practice for the EKA project.
-
 # EKA Python Practice
 
 Learning and practicing Python concepts through small, EKA-focused implementations.
